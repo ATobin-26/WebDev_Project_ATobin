@@ -19,9 +19,29 @@
         --default-link-colour:#00A;
         --default-link-hover-colour:#4ce;
         --default-link-visted-colour:#fff;
+
+        --figure-colour: rgba(192, 192, 192, 0.5) ;
     }
     @media (prefers-color-scheme: dark) {
-        
+        --primary-font-colour:#EEE;
+        --primary-background-colour:#FFF;
+        --secondary-font-colour:#FFF;
+        --secondary-background-colour:#333;
+        --tertiary-font-colour:#000;
+        --tertiart-background-clour:#999;
+
+        --primary-acent-colour:#359;
+        --secondary-acent-colour:#000;
+        --tertiary-acent-colour:#000;
+
+        --primary-border-colour:#999;
+
+        --default-link-colour:#00A;
+        --default-link-hover-colour:#4ce;
+        --default-link-visted-colour:#fff;
+
+        --figure-colour: rgba(96, 96, 96, 0.5);
+
     }
     background-color: var(--primary-background-colour);
     color: var(--primary-font-colour);
@@ -32,20 +52,39 @@ body{
     background-color: var(--primary-background-colour);
     /* Jakub Hałun https://commons.wikimedia.org/wiki/User:Jakubhal   */
     /*
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg");
+    */
+    /* This should work but it's curently dosen't seem to be
     background-image: image-set(
          url("https://upload.wikimedia.org/wikipedia/commons/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg")
-          x1 ,
+          x3 ,
          url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/3840px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg")
-          x1.2 ,
+          x3 ,
          url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/1280px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg")
           x2 ,
          url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/960px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg")
-          x4 ,
+          x2 ,
          url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/330px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg")
-          x8
+          x1
          
          );*/
-    background-image: url("https://upload.wikimedia.org/wikipedia/commons/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg");
+    
+    @media screen and ( (width <= 330px) or (height <= 220px)) {
+        background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/330px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg");   
+    }
+    @media screen and (((width > 330px) or ( height > 220px)) and ((width <= 960px) or (height <= 641px))) {
+        background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/960px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg");
+    }
+    @media screen and (((width > 960px) or ( height > 641px)) and ((width <= 1280px) or (height <= 855px))) {
+        background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/1280px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg");
+    }
+    @media screen and ( ( (width > 1280px) or ( height > 855px) ) and ((width <= 3840px) or (height <= 2564px )) ){
+        background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/3840px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg");;
+    }
+    @media screen and ((( width > 3840px) or ( height > 2564px)) /* and  ((width <= 6016px ) and (height <= 4017px ))*/ ){
+        background-image: url("https://upload.wikimedia.org/wikipedia/commons/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg");
+    }
+    
     background-attachment: fixed;
     background-size: cover;
     background-repeat: no-repeat;
@@ -60,12 +99,15 @@ p{
     line-height: max(1.5em , 18px);
     padding: 0.5em 0.5em;
 }
-a{
+* a{
     text-decoration: underline;
     color: var(--default-link-colour);
 }
-a:hover{
+* a:hover{
     color: var(--default-link-hover-colour);
+    transition: all;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
 }
 table{
     width: 100%;
@@ -109,15 +151,35 @@ footer{
         margin-right: 1em;
     }
 }
+@media (width < 600px) {
+    
+}
+@media ( (width >= 600px) and (width < 1024px )) {
+    
+}
+@media (width > 1024px) {
+    
+}
 article{
     margin-top: 0.5em;
     margin-bottom: 0.5em;
-    backdrop-filter: blur(0.5em) contrast(75%) brightness(125%);
-    /*filter: drop-shadow(0 0 0.5em black);*/
+    @media (prefers-color-scheme: light) {
+        backdrop-filter: blur(0.5em) contrast(75%) brightness(125%);
+        /*filter: drop-shadow(0 0 0.5em black);*/
+    }
+    @media (prefers-color-scheme: dark) {
+        backdrop-filter: blur(0.5em) contrast(75%) brightness(75%);
+        /*filter: drop-shadow(0 0 0.5em white);*/
+    }
+
     padding: 0.5em;
     border-width: 20px;
     border-color: var(--primary-border-colour);
     border-radius: 0.5em;
+
+    transition: all;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
 }
 nav{
     z-index: 1024;
@@ -127,7 +189,11 @@ nav{
         color: var(--secondary-font-colour);
         padding: 0.5em;
         min-height: max(48px, 2em);
-        min-width: max(48px, 2em);  
+        min-width: max(48px, 2em);
+
+        transition: all;
+        transition-duration: 0.2s;
+        transition-timing-function: ease-in-out;
     }
     a:hover{
         color: var(--secondary-font-colour);
@@ -140,7 +206,7 @@ nav{
     top: 0px;
 }
 figure{
-    background-color: rgba(192, 192, 192, 0.5);
+    background-color: var(--figure-colour);
     padding: 0.25em;
     
 }
