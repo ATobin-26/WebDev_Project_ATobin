@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="LucasSnowCompanyLogoDraft.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <title
+     id="title5">Lucas Snow Company Logo (Draft)</title>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="1.2222451"
+     inkscape:cx="395.99258"
+     inkscape:cy="207.40521"
+     inkscape:window-width="1920"
+     inkscape:window-height="1129"
+     inkscape:window-x="1912"
+     inkscape:window-y="274"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="powerclip"
+       message=""
+       id="path-effect4"
+       is_visible="true"
+       lpeversion="1"
+       inverse="true"
+       flatten="false"
+       hide_clip="false" />
+    <inkscape:path-effect
+       effect="powerclip"
+       message=""
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="1"
+       inverse="true"
+       flatten="false"
+       hide_clip="false" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath4">
+      <path
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.333"
+         d="M 27.19096,168.35254 C 69.108266,79.11746 98.50954,70.877649 136.53333,41.654237 l 81.57289,100.085883 -26.61243,48.5966 -42.8113,-42.8113 -23.14125,67.68814 -15.0418,-37.02599 -15.041812,23.14124 -10.992091,-53.80339 -36.447458,47.43955 z"
+         id="path4"
+         inkscape:label="snow"
+         display="none"
+         sodipodi:nodetypes="ccccccccccc"
+         transform="translate(-2.8926554,-1.7355932)" />
+      <path
+         id="lpe_path-effect4"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.333"
+         class="powerclip"
+         d="M -5,24.327691 H 464.89525 V 516.1322 H -5 Z m 32.19096,144.024849 20.827119,26.61243 36.447458,-47.43955 10.992091,53.80339 15.041812,-23.14124 15.0418,37.02599 23.14125,-67.68814 42.8113,42.8113 26.61243,-48.5966 L 136.53333,41.654237 C 98.50954,70.877649 69.108266,79.11746 27.19096,168.35254 Z" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:#3ccec9;fill-opacity:1;stroke:none;stroke-width:1.333"
+       id="path1"
+       transform="translate(2.8926554,1.7355932)"
+       sodipodi:type="arc"
+       sodipodi:cx="256"
+       sodipodi:cy="255.1322"
+       sodipodi:rx="256"
+       sodipodi:ry="256"
+       sodipodi:start="0.64936848"
+       sodipodi:end="4.2217859"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       inkscape:label="base"
+       clip-path="url(#clipPath4)"
+       inkscape:path-effect="#path-effect4"
+       d="M 459.89525,409.93119 A 256,256 0 0 1 187.87024,501.89998 256,256 0 0 1 1.5645016,283.39131 256,256 0 0 1 135.38357,29.327691" />
+    <path
+       style="fill:#5fc59b;fill-opacity:1;stroke:none;stroke-width:1.333"
+       d="m 288.7602,363.64438 87.41517,3.58885 -55.51006,-23.36315 55.0183,3.69239 -61.94621,-30.52886 63.04647,3.92759 -66.38229,-21.62537 53.85666,2.90314 -50.83798,-23.01851 40.68415,7.99895 -51.22893,-31.33143 32.64362,4.09651 -47.98219,-33.11614 -46.57511,35.24959 36.53222,-4.19197 -49.55278,23.81866 41.3498,-4.73309 -38.25431,23.91157 34.40656,-0.98632 -48.13899,24.86779 51.04213,-6.35629 -57.99183,28.3992 53.8975,-5.84166 -57.57011,29.85865 z"
+       id="path5"
+       transform="matrix(1.6198035,0,0,1.9089157,-138.7096,-395.66357)"
+       sodipodi:nodetypes="ccccccccccccccccccccccccc" />
+    <path
+       sodipodi:type="star"
+       style="display:none;fill:#5fc59b;fill-opacity:1;stroke:none;stroke-width:1.333"
+       id="path6"
+       inkscape:flatsided="false"
+       sodipodi:sides="7"
+       sodipodi:cx="104.71412"
+       sodipodi:cy="254.55367"
+       sodipodi:r1="102.10541"
+       sodipodi:r2="53.094814"
+       sodipodi:arg1="1.0158006"
+       sodipodi:arg2="1.4645996"
+       inkscape:rounded="0.36"
+       inkscape:randomized="0.2"
+       d="m 138.26065,350.36361 c -20.9239,8.13591 -26.88247,-34.3489 -46.046618,-26.99552 -19.164144,7.35338 -12.944505,20.99128 -35.396375,18.80503 C 34.365785,339.98688 90.024142,301.65405 69.852052,290.19288 49.679963,278.73171 18.743947,301.97715 18.34691,279.04407 17.949873,256.11099 57.352648,275.91715 56.616373,252.65319 55.880098,229.38923 -7.2831875,217.9585 6.2191667,203.42481 19.721522,188.89112 64.753064,215.05202 82.204217,201.55407 c 17.451152,-13.49795 1.985521,-61.53015 23.840943,-58.32268 21.85542,3.20747 -15.213892,68.81941 2.28329,76.78225 17.49717,7.96285 47.71259,-58.98909 65.86473,-45.43951 18.15215,13.54959 -2.14196,33.41838 -1.65813,55.73237 0.48382,22.31398 18.47639,23.19683 15.74548,45.06524 -2.7309,21.86842 -7.3479,-1.40273 -18.86596,17.87728 -11.51806,19.28 -10.23002,48.97868 -31.15392,57.11459 z"
+       inkscape:transform-center-x="-2.3114311"
+       inkscape:transform-center-y="-7.5256993"
+       transform="translate(80.570303,96.265818)" />
+  </g>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Lucas Snow Company Logo (Draft)</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <base>
+    <base href="./" target="_self">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Home Page of Lucas Snow Travel Agency">
@@ -14,14 +14,18 @@
     <meta name="ROBOTS" content="NOINDEX, NOFOLLOW">
     <meta name="web_author" content="">
     <meta name="designer" content="">
-    <meta name="created" content="2026-09-30">
+    <meta name="created" content="2026-09-30"> 
     <meta name="contact" content="">
     <meta name="audience" content="">
 
     <title>Lucas Snow Travel</title>
     <link rel="stylesheet" href="./css/style.css">
-    <link rel="icon" href="./icon.svg">
-    <link rel="preload" as="image" fetchpriority="high" type="image/jpeg" media="( ( width > 3840px ) and ( height > 2564px) )" href="https://upload.wikimedia.org/wikipedia/commons/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg">
+    <link rel="icon" href="./icons/LucasSnowCompanyLogoDraft.svg">
+    <link rel="preload" as="image" fetchpriority="high" type="image/jpeg" media="( (  width >= 3840px ) or ( height >= 2564px) )" href="https://upload.wikimedia.org/wikipedia/commons/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg">
+    <link rel="preload" as="image" fetchpriority="high" type="image/jpeg" media="( (( width  < 3840px ) or ( height < 2564px)) and ( ( width >= 1280px ) or ( height >= 855px) ) )" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/3840px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg">
+    <link rel="preload" as="image" fetchpriority="high" type="image/jpeg" media="( (( width  < 1280px ) or ( height < 855px)) and ( ( width >= 960px ) or ( height >= 641px ) ))" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/1280px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg">
+    <link rel="preload" as="image" fetchpriority="high" type="image/jpeg" media="( (( width  < 960px ) or ( height < 641px)) and ( ( width >= 330px ) or ( height >= 220px ) ))" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/960px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg">
+    <link rel="preload" as="image" fetchpriority="high" type="image/jpeg" media="(( width  < 330px ) or ( height < 220px))" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg/330px-Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg">
     <script src="./script.js"></script>
 </head>
 <body>
@@ -49,11 +53,11 @@
                     "
                     sizes="auto, ( width <= 3473px ) 3473px, ( width <= 1280px ) 1280px, ( width <= 960px ) 960px, (width <= 330px)  330px,  ">
                 -->
-                    <source srcset="https://upload.wikimedia.org/wikipedia/commons/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg 3473w" media="(  width > 1280px  )"  type="image/jpeg">
-                    <source srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg/1280px-Ski_resort%2C_Soelden_%28P1032644%29.jpg 1280w" media="( width > 960px )"  type="image/jpeg">
-                    <source srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg/330px-Ski_resort%2C_Soelden_%28P1032644%29.jpg 330w"  type="image/jpeg">
-                    <source srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg/960px-Ski_resort%2C_Soelden_%28P1032644%29.jpg 960w"  type="image/jpeg">
-                    <img fetchpriority="high" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg" width="4" height="3" title="a great view" alt="image of winter resort mountains" >
+                    <source srcset="https://upload.wikimedia.org/wikipedia/commons/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg 3473w" media="( width  > 1280px  )"  type="image/jpeg">
+                    <source srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg/1280px-Ski_resort%2C_Soelden_%28P1032644%29.jpg 1280w" media="( width  > 960px )"  type="image/jpeg">
+                    <source srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg/960px-Ski_resort%2C_Soelden_%28P1032644%29.jpg 960w" media="( width   > 330px)" type="image/jpeg">
+                    <source srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg/330px-Ski_resort%2C_Soelden_%28P1032644%29.jpg 330w"   type="image/jpeg">
+                    <img fetchpriority="high" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg" width="4" height="3" sizes="auto" loading="lazy" title="a great view" alt="one of our winter destinations" >
                 </picture>
                 <figcaption>
                     <cite>
@@ -66,14 +70,25 @@
             <hgroup>
                 <h1>Lucas Snow Travel</h1>
                 <p>your go to for winter holidays</p>
-                <hr>
             </hgroup>
+            <hr>
             <h2>
                 options
             </h2>
             <p>
                 content
             </p>
+            <!--
+                custom gallery work
+            -->
+                <div class="gallery-horizontal">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Ski_resort%2C_Soelden_%28P1032644%29.jpg">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Skier-carving-a-turn.jpg">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg">
+                </div>
+            <!--
+                custom gallery work
+            -->
         </article>
      </main>
      <footer>
@@ -106,6 +121,9 @@
                 </td>
                 <td>
                     <a href="https://twiter.com">Twiter</a>
+                </td>
+                <td>
+
                 </td>
             </tr>
         </table>
